@@ -71,6 +71,7 @@ _Resources for general topics (roadmaps, Frontend blogs, tutorials covering many
     <!--- Books | Start -->
 - Books <a name="general-books"></a>
   - [Frontend Developer Handbook 2019](https://frontendmasters.com/books/front-end-handbook/2019/) - A summary of the state of the Frontend ecosystem in 2019 (learning path, tools, trends, salaries, community resources, etc). There are no 2020 and 2021 editions.
+  - [The Concise TypeScript Book](https://github.com/gibbok/typescript-book) - A free and open-source TypeScript book covering fundamentals through advanced concepts, recently updated for TypeScript 7.
     <!--- Books | End -->
     <!--- Blogs | Start -->
 - Blogs <a name="general-blogs"></a>
