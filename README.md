@@ -194,6 +194,7 @@ _Resources for JavaScript._
     <!--- Tutorials | End -->
     <!--- Topic Tutorials | Start -->
 - Topic Tutorials <a name="js-topic-tutorials"></a>
+  - [Preserve Large Numbers and Identifiers in JSON](https://bestjson.com/learn/json-large-numbers) - Understand safe-integer limits, JSON parsing precision and identifier representations.
   - [Functional Javascript Workshop](https://github.com/timoxley/functional-javascript-workshop#readme) - A functional javascript workshop.
   - [Promise Cookbook](https://github.com/stevekane/promise-it-wont-hurt#readme) - a brief introduction to using Promises in JavaScript.
   - [Promises Workshop](https://github.com/stevekane/promise-it-wont-hurt#readme) - A workshopper module that teaches you to use promises in JavaScript.
